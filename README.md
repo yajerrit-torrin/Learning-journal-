@@ -12,7 +12,7 @@ I looked online to see if there were any tutorials and I found a channel on YouT
 https://youtube.com/playlist?list=PLmcbjnHce7SeAUFouc3X9zqXxiPbCz8Zp&si=JScxW8n5f36K60Hk
 
 # Week 3:
-**Tuesday 20th october**
+**Tuesday 20th October**
 
 This week I made code for a board where the pieces will be taking place on.
 It will be an invisible board that will go over a 3d model of a chessboard.
@@ -20,3 +20,5 @@ no issues with the code or it spawning yet.
 <img width="1906" height="1025" alt="image" src="https://github.com/user-attachments/assets/7fe11a46-4e9f-4606-ac50-123e6b826a1a" />
 <img width="1429" height="879" alt="image" src="https://github.com/user-attachments/assets/eb880b4b-8b18-443a-b4a9-d76ab7353b12" />
 
+# Week 4:
+**Tuesday 29th October**
