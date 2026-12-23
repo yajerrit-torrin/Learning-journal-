@@ -22,3 +22,5 @@ no issues with the code or it spawning yet.
 
 # Week 4:
 **Tuesday 29th October**
+
+For this week I made it where you can select tiles and it hovers red to show its been selected.
